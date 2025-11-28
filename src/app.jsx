@@ -1,11 +1,13 @@
 import React from "react";
+import MainPage from "./page/MainPage";
+import TaskProvider from "./components/ContextAPI";
 
-import Calculator from "./components/Calculator";
-
-function App() {
-
+const App = () => {
   return (
-    <Calculator />
+    <TaskProvider>
+      <MainPage />
+    </TaskProvider>
   );
-}
+};
+
 export default App;
